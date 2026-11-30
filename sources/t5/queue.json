@@ -2586,10 +2586,11 @@
     606,
     610
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 108172,
-   "claimed": "2026-11-30T23:25:41Z"
+   "claimed": "2026-11-30T23:25:41Z",
+   "note": "Published (printed pp. 596-600, PDF 606-610, p. + 10 assumed), but the closing PRECATIO on PDF 610 is damaged: its opening line(s) are illegible in the OCR ('[…] Sapientia Dei Patris…'; the garble may be 'Domine Jesu Christe'), and the fragment order was restored by the sense. Read the prayer from the scan and fill the […]. Otherwise: one worker; margin numerals fixed by the text: Job 31:33, Luke 14:23 (ref-only), Jer 10:24, Mich 7:9, Ezech 18:21 (noted), Prov 18:17 and Is 59:2 ref-only, Ps 39:18, Ps 88:21 (ref-only) + Acts 13:22, Matt 7:19 + Matt 3:10 (ref-only). DR slip: John 9:31 'doth his, will' has a stray comma."
   },
   {
    "id": "psalms-070",
