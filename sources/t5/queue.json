@@ -2631,10 +2631,11 @@
     621,
     628
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108175,
-   "claimed": "2026-11-30T23:35:24Z"
+   "claimed": "2026-11-30T23:35:24Z",
+   "note": "Printed pp. 611-618 (PDF 621-628, p. + 10 assumed). One worker. Uncertain margins, each noted: Dan 12:1 for Michael protector of the Synagogue (cf. Dan 10:21); John 15:13 for 'pro carissimis animam posui' (cf. John 10:15); John 10:20 ('insanit') a guess. 'Homo vorax': margin Luke vii, words of Matt 11:19 (tagged Matt, Luke 7:34 ref-only). John 8:4 ref-only (wording differs, noted). 'In manus tuas' tagged Ps 30:6 with Luke 23:46 ref-only. Denis's readings noted: Hab 1:13, 'Devorabimus' (v. 25), 'maligna' (v. 26). OCR guesses: 'prædictæ remunerationis' (v. 23), 'subsannaverunt me subsannatione' (v. 16). 'Quidam' on literal reading (v. 19) probably Lyra (noted)."
   },
   {
    "id": "psalms-073",
