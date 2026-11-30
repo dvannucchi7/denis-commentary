@@ -2376,9 +2376,10 @@
     556,
     557
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 108158
+   "order": 108158,
+   "claimed": "2026-11-30T22:44:35Z"
   },
   {
    "id": "psalms-055",
