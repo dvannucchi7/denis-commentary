@@ -2646,10 +2646,11 @@
     628,
     633
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 108176,
-   "claimed": "2026-11-30T23:41:00Z"
+   "claimed": "2026-11-30T23:41:00Z",
+   "note": "Published (printed pp. 618-623, PDF 628-633, p. + 10 assumed), but a blurred band across PDF 633 lost text, marked […]: the end of the v. 21 gloss after 'et ergo gaudens'; a few lines after 'Domine, ne discedas a' (v. 22) up to '…ma, etc.' (end of the v. 26 lemma); a line or two in the v. 27 gloss after 'qui desiderant'. Please check the scan. Opening read as 'Modo videndum est'. Unread margins placed: Gen 32:2, Ex 14:25, Matt 5:44 (noted, Luke 6:27 too), Esth 4:16, Jdt 9:1, 2 Par 20:3, 3 Kings 21:1, 2 Kings 3:27 and 20:9 (Joab), Matt 5:10. 'Salvabo te, et liberaberis; noli timere' after Mich 4:9 is not in Micheas (note points to Mich 4:10, Jer 30:10). 'nec desinat' (v. 6) kept, noted as probably 'nec sinat'. Douay-Rheims data slip: Is 25:1 reads 'I will exalt O thee'."
   },
   {
    "id": "psalms-074",
@@ -2660,10 +2661,11 @@
     633,
     638
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108177,
-   "claimed": "2026-11-30T23:41:24Z"
+   "claimed": "2026-11-30T23:41:24Z",
+   "note": "Printed pp. 623-628 (PDF 633-638, p. + 10 assumed). One worker (with Art. LXXIII in parallel). Opening 'Ait itaque' (OCR 'IT itaque'). v. 10 sentence 'vita et beatitudo creata, quæ est…' incomplete as printed (noted). Margin numerals fixed by the text: Mal 1:2-3 (read as 1 Mach), 2 Pet 2:21, Is 5:21, Is 66:12, Cant 4:7, Cant 5:1, Matt 6:26, Job 38:41, 1 Cor 13:12 (read as Luke 9:9). Uncertain notes as ref-only with a bracketed note: 1 Cor 1:24, 1 John 3:2, Rom 9:23 (allusion, cf. Rom 9:21-22); Dionysius, Celestial Hierarchy xv, a note only. Denis's variants noted: vagientes (Job 38:41), corda nostra (Gal 4:6), Is 66:12."
   },
   {
    "id": "psalms-075",
