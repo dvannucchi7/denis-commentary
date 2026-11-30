@@ -2601,10 +2601,11 @@
     610,
     615
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108173,
-   "claimed": "2026-11-30T23:26:28Z"
+   "claimed": "2026-11-30T23:26:28Z",
+   "note": "Printed pp. 600-605 (PDF 610-615, p. + 10 assumed). One worker. Denis's v. 18 reads with Ps 33:16 ('super justos ... in preces eorum'), tagged Ps 33:16 with a note; v. 21 'sperabimus' noted. 'Non est gaudere impiis' as ref-only Is 57:21 (margin 'Cf. Is. lvii, 21'), noted. Is 29:13 quoted in Matt 15:8's wording (noted). Ecclus 51:12 ending not in the verse (noted). Margin numerals fixed by the text: 1 Par 15:16, Job 26:12-13, Is 55:9, 32:8, 46:10, Wis 12:18, Mal 3:6, Jer 29:23, 23:23-24, Bar 4:4, Ecclus 23:28-29, 1 Cor 11:31, Zach 7:9, Rom 14:4/10/23. Unread margin at works of mercy taken as Matt 25:35 ref-only (noted)."
   },
   {
    "id": "psalms-071",
