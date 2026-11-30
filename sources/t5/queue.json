@@ -2541,10 +2541,11 @@
     594,
     596
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108169,
-   "claimed": "2026-11-30T23:15:16Z"
+   "claimed": "2026-11-30T23:15:16Z",
+   "note": "Printed pp. 584-586 (PDF 594-596, p. + 10 assumed). Anagogical exposition of Psalm 29, with prayer. One worker. Margin notes partly unreadable at 'fletus et stridor dentium': Matt 8:12 quoted, Matt 25:30 and Luke 13:28 (margin 'Luc. xiii, 25') ref-only, Matt 22:13 ref-only as a guess (noted). John 20:13 'nescimus' (as John 20:2), margin variant 'nescio' (noted). Apoc 21:4 quoted with Apoc 7:17 ref-only (second margin numeral unreadable). Gen 3:19 'cinis' for 'pulvis' (noted)."
   },
   {
    "id": "psalms-067",
