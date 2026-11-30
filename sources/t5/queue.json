@@ -2230,10 +2230,11 @@
     520,
     526
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108148,
-   "claimed": "2026-11-30T22:21:24Z"
+   "claimed": "2026-11-30T22:21:24Z",
+   "note": "Printed pp. 510-516 (PDF 520-526, p. + 10 assumed). Allegorical exposition of all of Psalm 17, with prayer. One worker. One OCR line at v. 42 is unreadable ('uo Dospbiymagn 2 oppete comae yore! ta 7'): restored by the sense as 'ad Dominum, nec exaudivit eos' with a note; check the scan (PDF ~524). Margin numerals resolved by sense: Ps 72:28, John 15:5, John 17:3, 2 Tim 4:8, Ps 50:7, Rom 1:28, 2 Mach 9:13, 1 Pet 2:9 (margin 'II Petr.'), 2 Mach 15:7-11, 15:26-27, Gen 3:1 (margin iii, 1-6); unread notes taken as Rom 8:32, 34, Matt 7:15, Col 3:9-10, Eph 4:23, 4:32, Rom 12:19, 2 Cor 4:17. 'Oratio justi penetrat cælos' (credited to Ecclesiasticus) is not in the Vulgate in those words: unmarked, with a note. 'qui in futuro' read as 'quæ' (v. 42). DR data slip: Apoc 22:12 'to every, man'."
   },
   {
    "id": "psalms-045",
