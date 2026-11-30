@@ -2496,10 +2496,11 @@
     585,
     589
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108166,
-   "claimed": "2026-11-30T23:07:37Z"
+   "claimed": "2026-11-30T23:07:37Z",
+   "note": "Printed pp. 575-579 (PDF 585-589, p. + 10 assumed). Psalm 28, with prayer. One worker. Heading split by the OCR, joined. Ark story: 1 Par 13, 15, 16 ref-only; margin's 1 Par 13 does not mention Silo (noted). Tyre and Sidon: margin partly illegible, Matt 15:21 + Mark 7:24 ref-only (noted). Apoc 17:15 ref-only, Denis's wording free (noted). Unreadable second note beside Matt 3:17 (noted). Margin numerals fixed: Matt 6:9, Ps 118:32 ref-only, 1 Cor 12:8-10, Heb 2:3-4, Mich 6:6-8, 1 Par 29:11-14. Zach 6:13 'in * solio' with margin variant 'super' (noted)."
   },
   {
    "id": "psalms-064",
@@ -2510,10 +2511,11 @@
     589,
     591
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108167,
-   "claimed": "2026-11-30T23:07:39Z"
+   "claimed": "2026-11-30T23:07:39Z",
+   "note": "Printed pp. 579-581 (PDF 589-591, p. + 10 assumed). Literal exposition of Psalm 29 (Christ's resurrection), no prayer. One worker. Margin numerals fixed by the text: Matt 27:53, Matt 27:19, Ps 85:13 ref-only, John 13:21, Heb 5:7, Is 1:6, Luke 22:43-44. Unreadable notes: beside 'pro crucifixoribus' (Luke 23:34 ref-only, noted) and beside 'ostendendo eis cicatrices' (John 20:20 ref-only + Luke 24:39, noted). Rom 8:17 joined with 2 Tim 2:12 (ref-only, noted)."
   },
   {
    "id": "psalms-065",
