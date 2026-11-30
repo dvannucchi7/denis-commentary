@@ -2510,9 +2510,10 @@
     589,
     591
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 108167
+   "order": 108167,
+   "claimed": "2026-11-30T23:07:39Z"
   },
   {
    "id": "psalms-065",
