@@ -2556,10 +2556,11 @@
     596,
     602
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108170,
-   "claimed": "2026-11-30T23:15:46Z"
+   "claimed": "2026-11-30T23:15:46Z",
+   "note": "Printed pp. 586-592 (PDF 596-602, p. + 10 assumed). Psalm 30 of Christ. One worker. Title's second half OCR'd mid-text, removed. Margin numerals fixed by the text: Ps 5:7 (margin Ps. x, 1), 2 Cor 1:5, Wis 11:25, Ecclus 11:27 (margin Eccli. v), Luke 23:46, Jer 17:18. Acts margin at v. 4 unreadable: Denis's words join Acts 6:7 and 2:47 (both tagged, noted). 1 Pet margin at v. 20 unread and unmatched (note only). Printed square brackets around 'anima mea et venter meus' and 'valde' dropped in the Latin, explained in notes. Readings chosen: 'et timor' (v. 12), 'declarasti' (v. 20)."
   },
   {
    "id": "psalms-068",
