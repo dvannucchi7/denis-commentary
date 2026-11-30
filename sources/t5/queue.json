@@ -2466,10 +2466,11 @@
     577,
     583
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108164,
-   "claimed": "2026-11-30T23:00:23Z"
+   "claimed": "2026-11-30T23:00:23Z",
+   "note": "This item held two articles (the cut missed the heading of Art. LXI mid-page on PDF 580): both published. Art. LX (Psalm 26 of Christ, with prayer), printed pp. 567-570, and Art. LXI (literal exposition of Psalm 27), pp. 570-573 (p. + 10 assumed). One worker each. LX: margin numerals fixed by the text (John 7:39, Matt 26:37, John 8:59, Luke 4:30, John 16:7, Is 45:15, John 8:49-50, Zach 3:8-9); 'Crucifige, crucifige eum' quoted as Luke 23:21 with Matt 27:23 ref-only (margin gives Matth. xxvii, 23 and an unclear second ref; noted); 26:4 'voluntatem' for 'voluptatem', John 17:24 'dilexi te', Matt 26:60-61 / Mark 14:58 wording noted. LXI: opening of the second paragraph garbled, 'Ait igitur Christus homo' partly guessed; margin numerals fixed (Is 53:12, Gal 3:13 + Deut 21:23 ref-only, Ps 87:5, John 12:32, Matt 12:24, Matt 11:19, Jas 1:17, John 9:16); 27:3 'tradas' for 'trahas' and Is 63:4 'retributionis' noted."
   },
   {
    "id": "psalms-062",
@@ -2480,10 +2481,11 @@
     583,
     585
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108165,
-   "claimed": "2026-11-30T23:00:25Z"
+   "claimed": "2026-11-30T23:00:25Z",
+   "note": "Printed pp. 573-575 (PDF 583-585, p. + 10 assumed). Moral exposition of Psalm 27, with prayer. One worker. Heading split by the OCR, joined. Margin numerals fixed by the text: Job 13:15, John 8:34, 2 Pet 2:19, 1 Tim 2:8, Mich 7:2, 5, 6, Jer 4:22, Is 65:24, Rom 6:12-13. Deut 1:29-30 per the margin, though Denis's singular wording is nearer Deut 1:21 / 31:6 (noted). Unreadable asterisked margin note at 'genibus' in the prayer (noted)."
   },
   {
    "id": "psalms-063",
