@@ -2407,10 +2407,11 @@
     561,
     566
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 108160,
-   "claimed": "2026-11-30T22:51:16Z"
+   "claimed": "2026-11-30T22:51:16Z",
+   "note": "Published, but the end of the PRECATIO is lost: it breaks off at 'non desistant,' at the foot of PDF 565, and the first lines of PDF 566 (above the heading of Art. LVII) were not read by the OCR; marked […]. Please check PDF 566. Printed pp. 551-556 (PDF 561-566, p. + 10 assumed). Psalm 24 (penitent soul), with prayer. One worker. The heading words 'AD TE, DOMINE, LEVAVI, ETC.' were misplaced in the OCR; title restored. Margin readings resolved by the text: Is 52:2, Prov 13:12, 2 Cor 3:18, Lam 3:41, Rom 12:19 + Heb 10:30 ref-only, Matt 6:33-34 and Matt 5:1 ref-only. Luke 9:26 quoted with Matt 16:28's 'in regno suo' (noted). Nehemias: 2 Esd 13:31 + 13:14 joined, margin mostly illegible (noted). Latin readings chosen: 'in æternumque pereant', 'invidentia fraternæ gratiæ', 'credendæ'."
   },
   {
    "id": "psalms-057",
@@ -2421,10 +2422,11 @@
     566,
     569
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108161,
-   "claimed": "2026-11-30T22:51:23Z"
+   "claimed": "2026-11-30T22:51:23Z",
+   "note": "Printed pp. 556-559 (PDF 566-569, p. + 10 assumed). Psalm 25 of Christ, no prayer. One worker. Title 'Psetos Decii' read as 'Psalmus David' (25:1). Margin readings resolved by the text (several numerals garbled): Mark 9:18 + Matt 17:16 ref-only (noted), Matt 3:17 with Matt 17:5 / Mark 1:11 ref-only (noted), Deut 16:19 + Ex 23:8 ref-only, Lev 6:13, Is 50:5, Prov 14:33 (noted), Matt 7:14, John 14:31, John 21:25, Apoc 2:9, Ps 1:1, Wis 2:19-20, Mal 3:1, 3:3, Matt 9:10-12, Matt 26:15, 26:26-27. 'qui Prophetas occiderunt': margin illegible, Matt 23:31 ref-only with a note. 'In ecclesiis benedicam te' (25:12) stands apart in the print, uncommented (noted)."
   },
   {
    "id": "psalms-058",
