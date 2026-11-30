@@ -2332,10 +2332,11 @@
     546,
     549
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108155,
-   "claimed": "2026-11-30T22:36:57Z"
+   "claimed": "2026-11-30T22:36:57Z",
+   "note": "Printed pp. 536-539 (PDF 546-549, p. + 10 assumed). Psalm 21:20-32 (Christ). One worker. Title split by the OCR, joined. Editor's footnote mark after 'auxilium tuum' dropped. Resurrection appearances at v. 23: margin only partly legible, given as reference-only Matt 28:18, Mark 16:12, Luke 24:13, John 20:1, John 21:1 with a note. Margin readings resolved by sense: Gen 25:25 + 27:36 (Jacob), Is 42:8, Mal 1:11, Is 42:10, John 17:1, John 6:51-52, Jer 23:5, Zach 9:10, John 3:5 (margin 'Joann. iii'), Matt 27:63-64 ref-only. Gen 22:18 in Denis's wording ('cognationes', as Gen 12:3), noted. Two unreadable margin notes (at 21:25 'despexit' and 'Videtur hoc contrarium') left without markers. DR data: John 17:1 lacks 'Father,' before 'the hour is come'."
   },
   {
    "id": "psalms-052",
