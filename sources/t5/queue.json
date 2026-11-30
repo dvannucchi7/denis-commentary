@@ -2303,10 +2303,11 @@
     536,
     539
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108153,
-   "claimed": "2026-11-30T22:32:05Z"
+   "claimed": "2026-11-30T22:32:05Z",
+   "note": "Printed pp. 526-529 (PDF 536-539, p. + 10 assumed). Anagogical exposition of Psalm 20 (vv. 9-13 skipped by Denis), with prayer. One worker. Garbled OCR lemmata at the start (20:2 'in virtute tua', 'lætabitur rex', 'Et super salutare tuum') and a few words ('non fraudasti eum', 'æterni Regis') restored from the Vulgate by the sense. Margin readings fixed by the text: Mal 4:2-3 (margin 'Malach. ii, 3'), Is 40:31, Rom 8:18, Apoc 22:4-5, 1 Pet 1:8-9 (Denis 'Videntes', noted), John 15:16, Apoc 6:9-10, Apoc 18:20 (margin 'Ibid. xxii'), Matt 25:21 (margin '21, 23'); 'Cor. ... 51' given as 1 Cor 15:54 with a note."
   },
   {
    "id": "psalms-050",
