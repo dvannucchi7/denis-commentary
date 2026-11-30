@@ -2215,10 +2215,11 @@
     514,
     519
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108147,
-   "claimed": "2026-11-30T22:10:50Z"
+   "claimed": "2026-11-30T22:10:50Z",
+   "note": "Printed pp. 504-509 (PDF 514-519, p. + 10 assumed). Psalm 17:26-51; Psalm 17 now complete (Arts. XLII-XLIII). One worker. Margin numerals resolved by sense: Rom 1:4, Is 42:1 (Denis follows Matt 12:18, noted), Mich 7:8-9, Deut 33:26-27, Is 11:2, Eph 3:14-17, Osee 13:14, Gal 3:13 (free, noted), Dan 9:27, Jer 2:27, Gal 1:13, John 8:28, John 15:24-25, Ps 52:6, Is 55:4-5, Ezech 34:22-24. Half-read notes guessed with notes: Matt 27:66 (sealed tomb), Acts 2:41 + 4:4, 1 Cor 15:9, Jer 32:33, Eph 1:22, Matt 11:29, 20:12, Luke 5:27, Luke 7:37 (margin 'vi, 37'). Editor's margin note on the year 1434 given as a bracketed note. DR data slip: Ezech 34:23 has 'I WILL SET UP ONE SHEPHERD OVER THEM' in capitals."
   },
   {
    "id": "psalms-044",
