@@ -2810,10 +2810,11 @@
     690,
     691
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108187,
-   "claimed": "2026-12-01T00:15:01Z"
+   "claimed": "2026-12-01T00:15:01Z",
+   "note": "Printed pp. 680-681 (PDF 690-691). Title completed from the heading's right half ('…QUADRAGESIMI SECUNDI DE CHRISTO'). Margin 'Ps. cix, 1' (read 'Ps. ax, 1') as ref-only Ps 109:1; 'Joann. xvii, 4-6' as three ref-only markers (Denis paraphrases); 'Joel ii, 28, 29' ref-only; Bar 3:38 ref-only (Denis puts it in the first person); unread 'xxiii, 46' is Luke 23:46; 'Luc.' beside 'Fiat voluntas tua' as ref-only Luke 22:42. 'non derelinquendo animam meam in inferno' (cf. Ps 15:10) has no margin note: left plain. OCR emendations: Solus (drop cap), Cœnæ, culpæ, viatrix."
   },
   {
    "id": "psalms-085",
