@@ -332,10 +332,11 @@
     146,
     153
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 201022,
-   "claimed": "2026-12-01T00:53:29Z"
+   "claimed": "2026-12-01T00:53:29Z",
+   "note": "Published as Art. XXIII (Ecclus 23, pp. 130-137, PDF 146-153). Two workers. Lost text marked […]: 23:4 (a word after 'acquiescere', foot of PDF 148 left), 23:24 (after 'Non fatigabitur transgrediens'), 23:25 (a garbled line at a column foot), 23:29 (after 'per propriam essentiam'). Lemmata rebuilt from the verse where the remains support them (23:1, 23:2, 23:4, 23:21, 23:22, 23:28, 23:38), and Is 64:8 at 23:4. Opening read 'A vitiis linguæ' (drop cap lost). Readings kept with notes: 'voluptabunt' (23:16), 'frustraverit' (23:13), 'Derelinquent' (23:36). Most margin notes unread or misread: references inferred from the Latin (e.g. Prov 21:23 + 13:3 joined, Deut 7:6/14:2/26:18, John 8:5, Lam 4:16 and 5:12 as reference-only, 2 Par 15:15, 2 Cor 1:23); 'Benedicite maledicentibus vobis' marked Luke 6:28 with a note (margin Rom. xii, 14). Deut 6:13, Ps 62:12, Rom 1:9, Ps 87:2 tagged with no margin note read. Check against the scan."
   },
   {
    "id": "sirach-024",
