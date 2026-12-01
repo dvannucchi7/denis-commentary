@@ -2841,12 +2841,13 @@
     696,
     707
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "part": 1,
    "parts": 3,
    "order": 108189,
-   "claimed": "2026-12-01T00:26:29Z"
+   "claimed": "2026-12-01T00:26:29Z",
+   "note": "Art. LXXXVI published whole from this part: the article ends on PDF 700 (pp. 686-690) with its PRECATIO; the rest of part 1 (PDF 701-707) and parts 2-3 are the volume's index of Scripture passages, not commentary (part 3 set to 'skip'; part 2 was claimed by another run at 00:26). One worker. Margin numerals corrected with notes: Is 33:22, Matt 28:20, Luke 9:23, Luke 12:32, Acts 21:13. Unread notes taken as Acts 4:18, Acts 5:19 (ref-only), Acts 2:4; 'Ibid. xxvii'(?) beside Paul's shipwrecks marked 2 Cor 11:25 with a note (probably Acts 27). Is 6:10 ref-only, Matt 13:15 quoted (Denis has Matthew's words). Mich 5:4 ref-only for 'magnificabitur'. Luke 12:4-5 closer to Matt 10:28 in its second half (noted). 'Confiteor tibi, Pater' tagged Luke 10:21 (no margin; also Matt 11:25). Also closed a parenthesis cut off in an Eph 2:5 marker (here and in one earlier Psalms article)."
   },
   {
    "id": "psalms-086-part2",
