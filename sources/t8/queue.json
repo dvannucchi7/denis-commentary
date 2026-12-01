@@ -39,12 +39,13 @@
     34,
     41
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "part": 1,
    "parts": 2,
    "order": 201002,
-   "claimed": "2026-12-01T00:31:33Z"
+   "claimed": "2026-12-01T00:31:33Z",
+   "note": "Not translated: this item is the whole of Art. III (Ecclus 3, PDF 34-41; Art. IV's heading is on PDF 41), but the OCR's gutter cut damaged the right columns: PDF 41 right column lost (only the first letters of each line; it holds the end of Art. III on 3:30-34 and the start of Art. IV), PDF 39 right column lost at the line ends (about 40% of each line), PDF 35 and 37 right columns partly cut (e.g. 'Quam malæ famæ est…' at 3:18 garbled). Too much missing to publish with gaps. Please re-run tools/ocr_columns.py on PDF 35, 37, 39, 41 and re-cut."
   },
   {
    "id": "sirach-003-part2",
@@ -55,11 +56,12 @@
     42,
     48
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
    "part": 2,
    "parts": 2,
-   "order": 201003
+   "order": 201003,
+   "note": "Not translated, and mis-cut: this is not part 2 of Art. III but Art. IV (Ecclus 4: 'ELUCIDATIO CAPITULI QUARTI', heading on PDF 41). Its opening (title and the first verses of ch. 4) stands in the lost right column of PDF 41; PDF 42-48 read well. Re-cut after PDF 41 is re-OCR'd, as Art. IV (not as a part of Art. III). Note also that sirach-004 (heading 'EXPOSITIO CAPITULI QUINTI', no ARTICULUS line in the cut) is then Art. V, and the following t8 items' 'art' numbers are probably one too low."
   },
   {
    "id": "sirach-004",
