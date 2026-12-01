@@ -2751,10 +2751,11 @@
     672,
     676
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108183,
-   "claimed": "2026-12-01T00:02:02Z"
+   "claimed": "2026-12-01T00:02:02Z",
+   "note": "Printed pp. 662-666 (PDF 672-676, p. + 10 assumed). One worker. Denis's title 'In finem, intellectus filiis Core' is the Vulgate title of Ps 41, not Ps 40 (noted). Margin 'I Par. xv, 5' (the Corites' service) tagged 1 Par 9:19 (noted); 'Poterat enim… trecentis denariis' tagged Mark 14:5 with Matt 26:7, John 12:5 ref-only (margin gives Matt/John; noted); stoning ref-only John 8:59 (second reference unreadable, cf. John 10:31). 'Prope est salus tua, salvabo te, noli timere' attributed to Micheas is not in Micheas and has no margin note: left untagged with a note (cf. Mich 4:9-10, Is 56:1). Unread margins identified from the text: Bar 3:35-38, Matt 26:42, Luke 1:48, Rom 8:32, Gal 2:20, Wis 2:20, Jer 18:20, John 13:27/30, Jer 11:20, Heb 7:24-25; 'Luc. iv, 5' read as Luke 9:58. Latin emendations of OCR: pœnæ illæ, naturæ, quæ, ipse Judas, pauperem."
   },
   {
    "id": "psalms-081",
@@ -2765,10 +2766,11 @@
     676,
     680
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108184,
-   "claimed": "2026-12-01T00:02:04Z"
+   "claimed": "2026-12-01T00:02:04Z",
+   "note": "Printed pp. 666-670 (PDF 676-680, p. + 10 assumed). One worker. Title completed from the line under the heading: 'EXPOSITIO EJUSDEM PSALMI QUADRAGESIMI TROPOLOGICA'. Margin numerals fixed by the text: Tob 4:7-8, Matt 28:20, Prov 26:20, Ezech 17:15, Wis 5:1-3, Is 54:7-8. Ecclus 3:33 and Is 58:8 loose renderings (ref-only, noted). Tagged without a margin note read (notes leaked into the OCR text): Ecclus 27:17/24, Prov 11:13, Eph 5:14, Rom 13:11, 1 Cor 15:51, Wis 3:8, 1 Cor 6:2. Denis's variants noted: Ecclus 41:15 'plus proderit', Matt 25:35-36. Whispering digression tagged v. 8 (susurrabant). Douay-Rheims data slip: Prov 3:3 reads 'mercy aud truth'."
   },
   {
    "id": "psalms-082",
