@@ -2795,10 +2795,11 @@
     688,
     690
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 108186,
-   "claimed": "2026-12-01T00:10:40Z"
+   "claimed": "2026-12-01T00:10:40Z",
+   "note": "Published with a gap: PDF 690 (p. 680), top of the left column (v. 4): after 'Hæc ergo juventus, est spiritualis profectus' about two lines are garbled in the OCR ('…Deus lætificat, [quando?] anima corde jucundo…'), marked […]; please check the scan. Printed pp. 678-680 (PDF 688-690). Title completed from the heading's right half ('…SECUNDI: JUDICA ME, DEUS, ET DISCERNE'). Unread margins identified from the text: Is 64:5-6 ('Ibid.'), Is 43:1, 4, 1 Kings 7:3 ('I Reg. vii, 3'), Lev 26:12 (ref-only beside 2 Cor 6:16), Ps 32:2, Ps 41:6, 12 (ref-only). 'Eccli' with no chapter and a second unreadable note beside 'invocantem te non posse perire': ref-only Ecclus 2:12 with a note. Is 24:2 tagged, Osee 4:9 ref-only (same words). Margin John xiv, 3 for 'In domo Patris mei' (v. 2; noted). DR data slip: Ps 42:3 'Sent forth thy light' (Challoner: 'Send forth')."
   },
   {
    "id": "psalms-084",
