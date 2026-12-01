@@ -2825,9 +2825,10 @@
     691,
     696
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 108188
+   "order": 108188,
+   "claimed": "2026-12-01T00:17:24Z"
   },
   {
    "id": "psalms-086-part1",
