@@ -2736,10 +2736,11 @@
     667,
     672
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108182,
-   "claimed": "2026-11-30T23:56:41Z"
+   "claimed": "2026-11-30T23:56:41Z",
+   "note": "Printed pp. 657-662 (PDF 667-672, p. + 10 assumed). One worker. Rest of the title after 'TRICESIMI' unreadable in the OCR (given as 'EXPOSITIO EJUSDEM PSALMI TRICESIMI NONI.', with an article note): check the scan. Denis skips vv. 5, 15-17 (treated in Art. LXXVIII). 'Lingua balborum' is Is 32:4, margin gives Is 35 (noted). 'Non quod ego volo' tagged Mark 14:36, margin seems Matt xxvi (noted). 'Panem nostrum quotidianum' as Luke 11:3 (margin unreadable). 1 Pet 5:7 ref-only, Wis 6:8 closer (noted). Prayer of Manasses (margin 'Oratio Manasse') translated as plain text. 'stabilis' kept in Ecclus 42:17. DR data slip: 1 Kings 15:22 'the fat or rams' (should be 'of rams')."
   },
   {
    "id": "psalms-080",
