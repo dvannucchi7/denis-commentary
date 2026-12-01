@@ -103,10 +103,11 @@
     59,
     66
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201006,
-   "claimed": "2026-12-01T00:39:15Z"
+   "claimed": "2026-12-01T00:39:15Z",
+   "note": "Published with gaps (two workers, split at v. 19). Art. VII = Ecclus 7, pp. 45-52 (PDF 59-66). Title only partly legible ('EXPLANATIO CAPITUII1 8EP''), given as '…SEPTIMI: NOLI FACERE MALA' (article note). Lost text marked […]: v. 4, four OCR lines after 'quo pluribus præest' (PDF 59-60); v. 12, a second Proverbs quotation after Prov 3:34 and the start of the next sentence; PDF 65 right column (vv. 31-35) has its line ends cut: several words lost ('in Deuteronomio […] est', 'in […] potentiis', v. 34 gloss). Please check PDF 59, 60, 65 against the scan. Garbled lemmata restored from the Vulgate (vv. 19, 20, 22, 28, 31, 35). Denis's readings kept with notes: 'ab homine ducatum' (7:4), 'in agilitate tua' (7:6). Margins mostly unread on these pages; references settled from the text (e.g. Ps 13:5, Ex 23:2, 2 Thess 3:10, Prov 24:12, 4 Kings 20:3, Is 64:6, Is 66:24, Is 58:3, Prov 31:20, Tob 4:3-4, Deut 6:5, 12:19, 14:27, Jdt 16:20-21, Matt 19:6, 5:32, Deut 24:1, Mal 2:16, Jer 3:3, Eph 6:4). DR data slip: Mal 2:16 'iniquity shalt cover' (should be 'shall')."
   },
   {
    "id": "sirach-008",
