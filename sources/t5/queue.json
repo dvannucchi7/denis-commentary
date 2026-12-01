@@ -2873,11 +2873,12 @@
     720,
     729
    ],
-   "status": "todo",
+   "status": "skip",
    "source": "ocr",
    "part": 3,
    "parts": 3,
-   "order": 108191
+   "order": 108191,
+   "note": "Not commentary: PDF 720-729 is the volume's index of Scripture passages (INDEX … QUÆ AD ILLUSTRANDUM COMMENTARIUM AB AUCTORE PASSIM ALLEGANTUR). Art. LXXXVI ends in part 1 (PDF ~696-700, with its PRECATIO) and is published whole from there."
   }
  ],
  "pages_cut": 729,
