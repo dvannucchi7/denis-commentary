@@ -2826,10 +2826,11 @@
     691,
     696
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108188,
-   "claimed": "2026-12-01T00:17:24Z"
+   "claimed": "2026-12-01T00:17:24Z",
+   "note": "Printed pp. 681-686 (PDF 691-696). One worker. Title completed ('QUADRAGESD' in the OCR). Misread margins resolved from the text: Ecclus 39:1, Ex 33:15-16, Deut 7:6-8, Jer 23:39-40, Is 63:15, Job 30:20-21; unread notes identified as 2 Par 14:11 and Job 31:4. With notes: Is 6:9 (Denis's wording is Matt 13:14), Job 31:24 (margin 25), 1 Mach 1:60 (margin i, 32 or 52). Chapter-only margins as ref-only v. 1: Ex 7, Gen 7, 11, 19, Jos 6, 8, 10 (Josue numerals partly illegible, noted). Lev 26:8 ref-only (quoted freely). Edition footnote 'mare Rubrum' at Jos 5:1 noted. v. 19: DR 'neither hast thou turned aside' vs Vulgate 'et declinasti' noted. OCR 'venerat' typed 'venerunt' (v. 18). DR data slips: Jos 7:6, 8:1, 10:1 read 'Joshua' (Challoner: Josue)."
   },
   {
    "id": "psalms-086-part1",
