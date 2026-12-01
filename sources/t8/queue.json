@@ -10,10 +10,11 @@
     17,
     28
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201000,
-   "claimed": "2026-12-01T00:27:02Z"
+   "claimed": "2026-12-01T00:27:02Z",
+   "note": "Not translated: the right column of PDF 17, 19, 23 and 25 is lost in the OCR (the gutter cut fell inside the right column: only the first few letters of each line survive, the rest was read as margin notes and is garbled; on PDF 17 the starts of the right-column lines sit at the ends of the left-column lines). About a quarter of the article is missing, so it was not published with gaps. Also: the end of Art. I on PDF 28 (top of the right column, 'que omnibus. Ideo subditur: Et in medio synagogae elidat te...' = Ecclus 1:40) was cut into sirach-002.txt because the Art. II heading spans both columns. Same OCR fault on other t8 pages: PDF 41, 89, 97, 107, 133, 137, 139 (and PDF 2-15, front matter). Please re-run tools/ocr_columns.py on these pages."
   },
   {
    "id": "sirach-002",
