@@ -2781,10 +2781,11 @@
     680,
     688
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108185,
-   "claimed": "2026-12-01T00:10:35Z"
+   "claimed": "2026-12-01T00:10:35Z",
+   "note": "Printed pp. 670-678 (PDF 680-688, p. + 10 assumed). Two workers, split at v. 7. 'Etenim Deus noster ignis est': margin 'Deut. 215' (Deut 4:24?), Denis's words are Heb 12:29 (tagged, noted). 'Carissimi, diligamus Deum, quoniam ipse prior dilexit nos' combines 1 John 4:7/10/19 (tagged 4:19, noted). 'Salus populi ego sum, dicit Dominus' is the Mass introit, not a verse: ref-only Is 43:11 per the margin 'Cf. Is. xliii, 11' (noted). Margin numerals fixed by the text: Ps 79:6, 2 Cor 3:18, 2 Cor 5:1, Heb 4:1/11, Mal 3:10, Is 43:25, 2 Cor 3:5, 2 Cor 4:16; unread notes taken as Gal 2:20, 1 Cor 13:12, Rom 7:24, Heb 10:19/22, Ps 67:36, Lam 3:26/28, 2 Cor 10:17, 2 Cor 1:5/7, Is 51:7/12, 2 Cor 4:8/10/11, Matt 3:13/16, Luke 3:21. Denis's variants noted: Mark 9:18, Lam 3:28, Mal 3:10, Jon 2:8. One general paragraph on love left untagged."
   },
   {
    "id": "psalms-083",
