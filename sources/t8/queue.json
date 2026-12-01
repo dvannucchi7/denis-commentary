@@ -66,16 +66,17 @@
   {
    "id": "sirach-004",
    "book": "sirach",
-   "art": 4,
+   "art": 5,
    "chapter_guess": 5,
    "pages": [
     48,
     51
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 201004,
-   "claimed": "2026-12-01T00:32:45Z"
+   "claimed": "2026-12-01T00:32:45Z",
+   "note": "Published as Art. V (pp. 34-37, PDF 48-51; the queue had art 4, corrected to 5: Art. IV is ch. 4, see sirach-003-part2). Article number lost in the scan ('ARTI('), confirmed by the running head 'ART. V'. First Ecclesiasticus article in the app (new data/commentary/sirach.json: work 'Enarratio in librum Ecclesiastici', t. VIII — please check the work title). One worker. Lost text marked […]: a line after 'Idcirco' (v. 1, foot of PDF 48 left) and part of the v. 6 lemma. Garbled lemmata (vv. 13-16, 18) and Deut 1:17 at the end rebuilt from the verse where the remains support it. Uncertain readings: 'incomparabiliter est horrendum', 'homicidii rei, et jure ad restitutionem tenentur', 'ut Climacus plenius docet'. 'Deus inultum abire non patitur' (said to be in Job; margin unreadable) has no verse: noted. Most margin notes on these pages are unread, so many tags are word-for-word quotations without a confirmed note (recheck lists 41 'no-margin'): check against the scan. Luke 18:24-25 (margin Luke; Denis has Matthew's 'regnum cælorum') and Prov 14:12 ('bona' for 'justa') noted."
   },
   {
    "id": "sirach-005",
