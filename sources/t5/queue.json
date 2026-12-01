@@ -2795,9 +2795,10 @@
     688,
     690
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 108186
+   "order": 108186,
+   "claimed": "2026-12-01T00:10:40Z"
   },
   {
    "id": "psalms-084",
