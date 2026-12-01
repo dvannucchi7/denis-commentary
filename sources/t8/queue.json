@@ -198,16 +198,17 @@
   {
    "id": "sirach-014",
    "book": "sirach",
-   "art": 14,
+   "art": 13,
    "chapter_guess": 13,
    "pages": [
     92,
     96
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 201013,
-   "claimed": "2026-12-01T00:42:55Z"
+   "claimed": "2026-12-01T00:42:55Z",
+   "note": "Published as Art. XIII (Ecclus 13, pp. 76-80, PDF 92-96; queue art 14 corrected to 13: sirach-013 was a repeat of PDF 92-93 in the scan). The end of the article (13:31-32) was taken from the right column of PDF 96 (the cut left it out); the end of Art. XII at the top of PDF 92 (12:19, Gen 31:5) was left out. One worker. Lost text marked […]: 13:13 (two places, foot of PDF 93 right; both copies of the page garbled there) and 13:28-29 (three places, foot of PDF 95 right). Lemmata rebuilt from the verse where the remains support them: 13:12 'Ex hoc enim magis te advocabit', 13:13 'Ne improbus sis', 13:24, 13:27 'insuper et arguitur', 13:28 'Dives locutus est, et omnes tacuerunt'. Most margin notes unread: 1 Pet 5:6, Ps 39:2, Ps 9:24, Prov 19:4-7, Prov 22:22-23, Prov 30:14, Is 3:15, Job 36:5 etc. are word-for-word quotations with no margin note read; the Judges note at 13:1 and the 'dog' notes at 13:22 (given as Matt 15:26, Ps 21:17, Apoc 22:15) are guesses from partly legible margins: check against the scan."
   },
   {
    "id": "sirach-015",
