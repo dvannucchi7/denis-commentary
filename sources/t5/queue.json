@@ -2857,12 +2857,13 @@
     708,
     719
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "part": 2,
    "parts": 3,
    "order": 108190,
-   "claimed": "2026-12-01T00:26:35Z"
+   "claimed": "2026-12-01T00:26:35Z",
+   "note": "No commentary: PDF 708-729 are the volume's indexes (Scripture index 'quae ad illustrandum commentarium ab auctore passim allegantur', then the subject index), not part of Art. LXXXVI. Art. LXXXVI (Ps 43, moral exposition) ends in part 1 with its PRECATIO (part1.txt line ~430); merge part 1 as the whole article (no part/parts). Nothing to translate; t5 ends here."
   },
   {
    "id": "psalms-086-part3",
@@ -2873,12 +2874,12 @@
     720,
     729
    ],
-   "status": "skip",
+   "status": "done",
    "source": "ocr",
    "part": 3,
    "parts": 3,
    "order": 108191,
-   "note": "Not commentary: PDF 720-729 is the volume's index of Scripture passages (INDEX … QUÆ AD ILLUSTRANDUM COMMENTARIUM AB AUCTORE PASSIM ALLEGANTUR). Art. LXXXVI ends in part 1 (PDF ~696-700, with its PRECATIO) and is published whole from there."
+   "note": "No commentary: PDF 708-729 are the volume's indexes (Scripture index 'quae ad illustrandum commentarium ab auctore passim allegantur', then the subject index), not part of Art. LXXXVI. Art. LXXXVI (Ps 43, moral exposition) ends in part 1 with its PRECATIO (part1.txt line ~430); merge part 1 as the whole article (no part/parts). Nothing to translate; t5 ends here."
   }
  ],
  "pages_cut": 729,
