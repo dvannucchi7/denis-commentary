@@ -2857,11 +2857,12 @@
     708,
     719
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
    "part": 2,
    "parts": 3,
-   "order": 108190
+   "order": 108190,
+   "claimed": "2026-12-01T00:26:35Z"
   },
   {
    "id": "psalms-086-part3",
