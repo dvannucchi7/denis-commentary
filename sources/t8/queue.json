@@ -87,9 +87,10 @@
     52,
     58
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 201005
+   "order": 201005,
+   "claimed": "2026-12-01T00:38:50Z"
   },
   {
    "id": "sirach-007",
