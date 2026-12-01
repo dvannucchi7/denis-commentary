@@ -187,10 +187,11 @@
     90,
     92
    ],
-   "status": "in-progress",
+   "status": "duplicate",
    "source": "ocr",
    "order": 201012,
-   "claimed": "2026-12-01T00:42:21Z"
+   "claimed": "2026-12-01T00:42:21Z",
+   "note": "Not translated: mis-cut. PDF 90-91 are a repeat in the scan of PDF 92-93 (printed pp. 76-77 twice; PDF 90 = 92, 91 = 93), so this item is the first two pages of Art. XIII (ch. 13) from the poorer copy. Art. XIII is translated from sirach-014 (PDF 92-96). The end of Art. XII (ch. 12) stands at the top of PDF 92 (= 90), left 'occidit Antiochum… occiditque eos' and right 'Caput suum movebit…' (12:19); it belongs with sirach-012."
   },
   {
    "id": "sirach-014",
@@ -201,9 +202,10 @@
     92,
     96
    ],
-   "status": "todo",
+   "status": "in-progress",
    "source": "ocr",
-   "order": 201013
+   "order": 201013,
+   "claimed": "2026-12-01T00:42:55Z"
   },
   {
    "id": "sirach-015",
