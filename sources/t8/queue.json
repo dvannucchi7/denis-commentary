@@ -25,11 +25,11 @@
     28,
     33
    ],
-   "status": "done",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201001,
    "claimed": "2026-12-01T00:28:22Z",
-   "note": "Printed pp. 14-19 (PDF 28-33, p. = PDF - 14). One worker. OCR damage: PDF 31 right column cut inside (rebuilt row by row from the split fragments); its first two rows are lost, with the v. 11 lemma ('et scitote quia nullus speravit in Domino et confusus est') -> [...]; small gaps marked [...] in v. 3 (three places), v. 11 ('ni[...] aliquis sperans', 'timor admi[...]', 'multa ma[...]ia'), v. 12, v. 18, v. 22 ('Qu[...] autem'). Please check PDF 29, 31 against the scan. Garbled lemmata restored from the Vulgate. t8 margin reading is poor: most references identified from the text (Ps 10:8, Job 7:1, Rom 7:24, Num 11:15, 3 Kings 19:4, 2 Cor 1:8, Ps 90:15, 1 Cor 10:13, Ps 26:14, Ps 49:15, Wis 3:6, Jas 1:2, Heb 11:6, 2 Par 20:20, Is 30:18, Ps 83:13, Ps 111:1 etc. tagged without a margin note read). Noted: Jer 3:2 'Dirige' (Vulgate 'Leva'); 'Sancti eritis' tagged Lev 11:44 (Denis: 'per Moysen'), wording of 1 Pet 1:16; tree simile Jer 17:8 mixed with Ps 1:3; Luke 11:13 rather than Matt 7:11 ('spiritum bonum'); 'Nolite in sublime ferri' Luke 12:29 (Vulgate 'tolli'); 'bis in id ipsum' ref-only Nah 1:9. Unmatched margin scraps: 'Hu I', 'ds llo0Na 1', 'Ne 21', 'TES!', 'TER n'. The end of Art. I (Ecclus 1:40, top of PDF 28 right column) was in this item's text and was left out (Art. I is needs-scan)."
+   "note": "Published with gaps. Printed pp. 14-19 (PDF 28-33, p. = PDF - 14). One worker. OCR damage: PDF 31 right column cut inside (rebuilt row by row from the split fragments); its first two rows are lost, with the v. 11 lemma ('et scitote quia nullus speravit in Domino et confusus est') -> [...]; small gaps marked [...] in v. 3 (three places), v. 11 ('ni[...] aliquis sperans', 'timor admi[...]', 'multa ma[...]ia'), v. 12, v. 18, v. 22 ('Qu[...] autem'). Please check PDF 29, 31 against the scan. Garbled lemmata restored from the Vulgate. t8 margin reading is poor: most references identified from the text (Ps 10:8, Job 7:1, Rom 7:24, Num 11:15, 3 Kings 19:4, 2 Cor 1:8, Ps 90:15, 1 Cor 10:13, Ps 26:14, Ps 49:15, Wis 3:6, Jas 1:2, Heb 11:6, 2 Par 20:20, Is 30:18, Ps 83:13, Ps 111:1 etc. tagged without a margin note read). Noted: Jer 3:2 'Dirige' (Vulgate 'Leva'); 'Sancti eritis' tagged Lev 11:44 (Denis: 'per Moysen'), wording of 1 Pet 1:16; tree simile Jer 17:8 mixed with Ps 1:3; Luke 11:13 rather than Matt 7:11 ('spiritum bonum'); 'Nolite in sublime ferri' Luke 12:29 (Vulgate 'tolli'); 'bis in id ipsum' ref-only Nah 1:9. Unmatched margin scraps: 'Hu I', 'ds llo0Na 1', 'Ne 21', 'TES!', 'TER n'. The end of Art. I (Ecclus 1:40, top of PDF 28 right column) was in this item's text and was left out (Art. I is needs-scan)."
   },
   {
    "id": "sirach-003-part1",
@@ -247,10 +247,11 @@
     112,
     118
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201016,
-   "claimed": "2026-12-01T00:43:46Z"
+   "claimed": "2026-12-01T00:43:46Z",
+   "note": "Published with gaps; please check PDF 117 (p. 101) against the scan: right column lost the ends of its lines and some lines are noise. Gaps marked [...]: v. 4 (opening word), v. 20, v. 29 (three places), v. 30 ('[...] dicitur quasi solus lucens', 'prava et i[...]', 'Ut male age[...]' rest lost, cf. Jer 9:5), v. 31 (four places). Cut-off words completed from the fuller line readings in the margins JSON 'ctx' field (sources/t8/margins/p113-p118.json). Printed pp. 96-102 (PDF 112-118; offset is 16 here, 14 at the start of the volume). The tail of Art. XVI (Ecclus 16:31, top of PDF 112 right column, 'Anima omnis vitalis...' to '...ad regem seu principem') was in this item's text and was left out (sirach-016 is needs-scan). Lemmata of vv. 30-31 restored from the Vulgate. Readings noted: v. 18 'Eleemosyna viri quasi sacculus' (not 'signaculum'), v. 7 'oculum ipsorum', v. 9 'lege vitae', v. 19, v. 23. 'Et Dominus loquebatur' tagged Ex 19:16 with note (cf. 19:19); Lev 19:18, Matt 24:29, Matt 25:13 ref-only from unreadable notes."
   },
   {
    "id": "sirach-018",
