@@ -116,10 +116,11 @@
     66,
     69
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201007,
-   "claimed": "2026-12-01T00:40:57Z"
+   "claimed": "2026-12-01T00:40:57Z",
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 67, 69 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on those pages and re-cut. Also PDF 67 right column has a few garbled lines (8:5-7: the Diogenes saying, 'Memento quoniam omnes in correptione sumus', 'Ne spernas hominem in sua senectute'). This item is Art. VIII (ch. 8); its end (8:19-22) is in the cut column of PDF 69."
   },
   {
    "id": "sirach-009",
@@ -130,9 +131,10 @@
     69,
     73
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201008
+   "order": 201008,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 69, 71, 73 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on those pages and re-cut."
   },
   {
    "id": "sirach-010",
@@ -143,9 +145,10 @@
     73,
     80
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201009
+   "order": 201009,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 73, 79 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on those pages and re-cut."
   },
   {
    "id": "sirach-011",
@@ -156,9 +159,10 @@
     81,
     87
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201010
+   "order": 201010,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 81 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-012",
@@ -169,9 +173,10 @@
     87,
     90
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201011
+   "order": 201011,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 89 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-013",
@@ -208,9 +213,10 @@
     96,
     102
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201014
+   "order": 201014,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 97 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-016",
@@ -221,9 +227,10 @@
     102,
     112
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201015
+   "order": 201015,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 103, 105, 107 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on those pages and re-cut."
   },
   {
    "id": "sirach-017",
@@ -247,9 +254,10 @@
     118,
     125
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201017
+   "order": 201017,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 125 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-019",
@@ -260,9 +268,10 @@
     125,
     130
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201018
+   "order": 201018,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 125 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-020",
@@ -273,9 +282,10 @@
     130,
     135
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201019
+   "order": 201019,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 133 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-021",
@@ -286,9 +296,10 @@
     135,
     141
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201020
+   "order": 201020,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 137, 139, 141 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on those pages and re-cut."
   },
   {
    "id": "sirach-022",
@@ -299,9 +310,10 @@
     141,
     146
    ],
-   "status": "todo",
+   "status": "needs-scan",
    "source": "ocr",
-   "order": 201021
+   "order": 201021,
+   "note": "Not translated: the OCR's gutter cut fell inside the right column of PDF 141 (right-column lines only about 24-30 characters, the rest of each line lost or read as margin notes), the same fault as sirach-001/003/005. Please re-run tools/ocr_columns.py on that page and re-cut."
   },
   {
    "id": "sirach-023",
