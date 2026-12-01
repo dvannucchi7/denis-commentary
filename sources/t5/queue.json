@@ -2706,10 +2706,11 @@
     653,
     661
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 108180,
-   "claimed": "2026-11-30T23:50:23Z"
+   "claimed": "2026-11-30T23:50:23Z",
+   "note": "Printed pp. 643-651 (PDF 653-661, p. + 10 assumed). Two workers, split at v. 6. Margin numerals fixed by the text: Phil 3:20, 2:12, Rom 9:16, 2 Tim 2:17, Tit 2:1, Ecclus 20:7, 6:5, Prov 29:11, Ps 118:106, Zach 14:7/9, Is 40:15, Is 66:23, Heb 4:11, Job 8:9, 2 Kings 14:14, Bar 3:16-19, Col 1:13, Heb 11:13-14, Gen 47:8-9, Dan 4:31-32, Ezech 24:24, Luke 15:12. Margin 'I Tim. ii' for 'Noli verbis contendere' tagged 2 Tim 2:14 (noted); 'Tu, Pater, in me' tagged John 17:21 though the margin seems to read John xv (noted); Jer 45:3 noted as Baruch's words. Stray OCR 'ww.' beside 1 Par taken as ref-only 1 Par 25:7. Douay-Rheims puts 'The strength of thy hand…' in 38:11 (Vulgate v. 12); data slip: 38:13 reads 'Be no silent'. Readings: 'in beneplacito tuæ memoriæ' (line end cut), 'lædi' for OCR 'edi'."
   },
   {
    "id": "psalms-078",
@@ -2720,10 +2721,11 @@
     661,
     666
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 108181,
-   "claimed": "2026-11-30T23:50:25Z"
+   "claimed": "2026-11-30T23:50:25Z",
+   "note": "Published (printed pp. 651-656, PDF 661-666, p. + 10 assumed), but a word or two is lost in the OCR at v. 9 ('volui, sicut […], et legem tuam'; OCR 'sieut Qu. visz e/ legem'), marked […]; please check the scan. Margin numerals fixed by the text: John 20:17/23, Luke 24:49, Prov 29:25, Luke 10:42, John 14:10, 5:19-20, Is 55:8-9, 2:3, 2 Thess 3:2, Is 1:11, John 6:38, Ps 1:2, Mal 3:1, Is 42:1-4, Is 1:6, 53:8, John 8:59, Zach 9:10, Luke 22:66. Unread Matthew note taken as ref-only Matt 26:64 (noted); 'Ps. xxxiv' with verse unread as ref-only Ps 34:4 (noted, cf. 34:26); Ps 34:15 tagged without a margin note (Denis names the psalm)."
   },
   {
    "id": "psalms-079",
