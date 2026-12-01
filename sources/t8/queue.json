@@ -87,10 +87,11 @@
     52,
     58
    ],
-   "status": "in-progress",
+   "status": "needs-scan",
    "source": "ocr",
    "order": 201005,
-   "claimed": "2026-12-01T00:38:50Z"
+   "claimed": "2026-12-01T00:38:50Z",
+   "note": "Not translated: this is Art. VI (Ecclus 6; running head 'ART. VI', PDF 52-58 = pp. 38-44; queue 'art' 5 is one too low). The right column of PDF 57 lost about half of every line at the gutter cut (vv. 30-34 or so: 'furo salutaris…', 'Fili, si attenderis mihi…'), a whole column's sense; not published with gaps. Please re-run tools/ocr_columns.py on PDF 57. The other pages read well."
   },
   {
    "id": "sirach-007",
