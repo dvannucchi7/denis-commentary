@@ -25,10 +25,11 @@
     28,
     33
    ],
-   "status": "in-progress",
+   "status": "done",
    "source": "ocr",
    "order": 201001,
-   "claimed": "2026-12-01T00:28:22Z"
+   "claimed": "2026-12-01T00:28:22Z",
+   "note": "Printed pp. 14-19 (PDF 28-33, p. = PDF - 14). One worker. OCR damage: PDF 31 right column cut inside (rebuilt row by row from the split fragments); its first two rows are lost, with the v. 9 lemma ('et scitote quia nullus speravit in Domino et confusus est') -> [...]; small gaps marked [...] in v. 3 (three places), v. 11 ('ni[...] aliquis sperans', 'timor admi[...]', 'multa ma[...]ia'), v. 12, v. 18, v. 22 ('Qu[...] autem'). Please check PDF 29, 31 against the scan. Garbled lemmata restored from the Vulgate. t8 margin reading is poor: most references identified from the text (Ps 10:8, Job 7:1, Rom 7:24, Num 11:15, 3 Kings 19:4, 2 Cor 1:8, Ps 90:15, 1 Cor 10:13, Ps 26:14, Ps 49:15, Wis 3:6, Jas 1:2, Heb 11:6, 2 Par 20:20, Is 30:18, Ps 83:13, Ps 111:1 etc. tagged without a margin note read). Noted: Jer 3:2 'Dirige' (Vulgate 'Leva'); 'Sancti eritis' tagged Lev 11:44 (Denis: 'per Moysen'), wording of 1 Pet 1:16; tree simile Jer 17:8 mixed with Ps 1:3; Luke 11:13 rather than Matt 7:11 ('spiritum bonum'); 'Nolite in sublime ferri' Luke 12:29 (Vulgate 'tolli'); 'bis in id ipsum' ref-only Nah 1:9. Unmatched margin scraps: 'Hu I', 'ds llo0Na 1', 'Ne 21', 'TES!', 'TER n'. The end of Art. I (Ecclus 1:40, top of PDF 28 right column) was in this item's text and was left out (Art. I is needs-scan)."
   },
   {
    "id": "sirach-003-part1",
